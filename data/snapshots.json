@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": 1787617759032,
-    "subscriber_count": 15,
-    "view_count": 0,
-    "video_count": 0
-  },
-  {
     "timestamp": 1787638937808,
     "subscriber_count": 15,
     "view_count": 0,
@@ -2185,6 +2179,12 @@
   },
   {
     "timestamp": 1797354835896,
+    "subscriber_count": 0,
+    "view_count": 0,
+    "video_count": 0
+  },
+  {
+    "timestamp": 1797408745972,
     "subscriber_count": 0,
     "view_count": 0,
     "video_count": 0
